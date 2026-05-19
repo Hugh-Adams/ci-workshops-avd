@@ -10,3 +10,4 @@
         name: arista.avd.cv_deploy
       vars:
         cv_run_change_control: true
+        cv_server: "pre-workshop-test-1-376c99e3-eos.topo.testdrive.arista.com"
